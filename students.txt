@@ -1,0 +1,11 @@
+101,Sanika,BCA,85.5
+102,Uma,BCA,90.0
+103,Saloni,BCA,78.5
+104,Sayli,BCA,92.0
+105,Supriya,BCA,81.0
+106,riya,BCA,88.5
+107,Gayatri,BCA,75.0
+108,Sneha,BCA,95.0
+109,Rasika,BCA,83.5
+110,Pooja,BCA,89.0
+111,rajlaxmi,BCA,89.0
