@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Student Records</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: white;
+            padding: 30px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        table {
+            width: 90%;
+            margin: 20px auto;
+            border-collapse: collapse;
+            background-color: white;
+            box-shadow: 0 5px 15px rgb(0,0,0);
+        }
+
+        th, td {
+            padding: 12px;
+            border: 1px solid white;
+            text-align: center;
+        }
+
+        th {
+            background-color:rgb(67, 67, 230);
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: white;
+        }
+
+        .btn-container {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            margin: 5px;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .add-btn {
+            background-color: #28a745;
+        }
+
+        .dashboard-btn {
+            background-color: rgb(135, 135, 254);
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>Student Records</h2>
+
+<table>
+
+    <tr>
+        <th>Roll Number</th>
+        <th>Name</th>
+        <th>PRN</th>
+        <th>Phone Number</th>
+        <th>Address</th>
+    </tr>
+
+    {% for student in std_info %}
+
+    <tr>
+        <td>{{ student[0] }}</td>
+        <td>{{ student[1] }}</td>
+        <td>{{ student[2] }}</td>
+        <td>{{ student[3] }}</td>
+        <td>{{ student[4] }}</td>
+    </tr>
+
+    {% endfor %}
+
+</table>
+
+<div class="btn-container">
+
+    <a href="/" class="btn dashboard-btn">
+        Dashboard
+    </a>
+
+    <a href="/login" class="btn add-btn">
+        Add Student
+    </a>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Student Registration</title>
+
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background-color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            width: 350px;
+            padding: 30px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 12px;
+            box-sizing: border-box;
+            border: 1px solid white;
+            border-radius: 5px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color:rgb(76, 76, 247);
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: rgb(76, 76, 247);;
+        }
+
+        .dashboard-btn {
+            display: block;
+            text-align: center;
+            margin-top: 15px;
+            padding: 10px;
+            background-color: rgb(124, 124, 245);;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Student Registration</h2>
+
+    <form method="POST" action="/login">
+
+        <input
+            type="text"
+            name="roll_no"
+            placeholder="Roll Number"
+            required
+        >
+
+        <input
+            type="text"
+            name="username"
+            placeholder="Name"
+            required
+        >
+
+        <input
+            type="text"
+            name="PRN"
+            placeholder="PRN"
+            required
+        >
+
+        <input
+            type="text"
+            name="phone_no"
+            placeholder="Phone Number"
+            required
+        >
+
+        <input
+            type="text"
+            name="address"
+            placeholder="Address"
+            required
+        >
+
+        <button type="submit">
+            Submit
+        </button>
+
+    </form>
+
+    <a href="/" class="dashboard-btn">
+        Back to Dashboard
+    </a>
+
+</div>
+
+</body>
+</html>

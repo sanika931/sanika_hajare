@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Dashboard</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        .header {
+            background-color: #6f42c1;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .dashboard {
+            width: 80%;
+            margin: 40px auto;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            width: 250px;
+            padding: 30px;
+            background-color: white;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .card h2 {
+            color: #6f42c1;
+            font-size: 40px;
+            margin: 10px;
+        }
+
+        .card p {
+            font-size: 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background-color: rgb(139, 177, 254);
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+
+        .btn:hover {
+            background-color: #0056b3;
+        }
+
+        .register {
+            background-color: rgb(80, 216, 146)
+        }
+
+        .register:hover {
+            background-color: rgb(80, 216, 146);
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="header">
+    <h1>Student Management Dashboard</h1>
+    <p>Welcome to Student Management System</p>
+</div>
+
+<div class="dashboard">
+
+    <div class="card">
+        <h2>{{ total_students }}</h2>
+        <p>Total Students</p>
+
+        <a href="/students" class="btn">
+            View Students
+        </a>
+    </div>
+
+    <div class="card">
+        <h2>+</h2>
+        <p>Add New Student</p>
+
+        <a href="/login" class="btn register">
+            Add Student
+        </a>
+    </div>
+
+</div>
+
+</body>
+</html>
